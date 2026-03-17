@@ -1,0 +1,5 @@
+# Agent Bridge (auto-added by let-them-talk init)
+.agent-bridge/
+.mcp.json
+.codex/
+.gemini/
